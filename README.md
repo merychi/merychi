@@ -27,7 +27,7 @@
       <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="40" />
     </a>
     &nbsp;
-    <a href="https://discord.com/users/merrymm" target="_blank">
+    <a href="https://discord.gg/merrymm" target="_blank">
       <img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="40" />
     </a>
   </p>
